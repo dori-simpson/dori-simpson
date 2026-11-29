@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Profile Banner -->
-<img width="640" height="360" alt="profile_photo" src="https://github.com/dori-simpson/dori-simpson/blob/main/profile_photo.gif?raw=true" />
+<img width="1280" height="400" alt="profile_photo" src="https://github.com/dori-simpson/dori-simpson/blob/main/profile_photo.gif?raw=true" />
 
 <br/><br/>
 
