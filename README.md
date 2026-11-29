@@ -1,64 +1,63 @@
-# Hi, I'm Dori Simpson 👋
+<div align="center">
 
-Advanced Cloud Architect, Data Engineer, and AI/ML Practitioner specializing in scalable infrastructure, predictive modeling, and robust automation pipelines. I bridge the gap between raw data engineering and intelligent, production-ready AI solutions.
+<!-- Profile Banner -->
+<img width="640" height="360" alt="profile_photo" src="https://github.com/dori-simpson/dori-simpson/blob/main/profile_photo.gif?raw=true" />
 
----
+<br/><br/>
 
-## 🛠️ Technical Ecosystem
+<!-- Tagline -->
+<h3><code>Curiosity is my algorithm. Data is my language. Quality is my standard. Innovation is my destination.</code></h3>
 
-### **Cloud & Infrastructure**
-* **Platforms:** AWS (S3, IAM, Athena, Glue, Redshift, EMR, EC2)
-* **DevOps / SRE:** Docker, Kubernetes, Infrastructure as Code, CI/CD Pipelines
-* **Networking:** Architecture design, secure systems integration
+<br/>
 
-### **Data Engineering & AI/ML**
-* **Languages:** Python, Go, SQL, Bash
-* **Data Ecosystem:** Pandas, NumPy, ETL Pipelines, Relational & Non-Relational Databases
-* **Machine Learning:** Scikit-Learn, TensorFlow, Natural Language Processing (NLP), Predictive Modeling, Model Evaluation
+<!-- Focus Badges -->
+<p>
+  <img src="https://img.shields.io/badge/Focus-AI_%26_Automation-0EA5E9?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Data_%26_BI-6366F1?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-QA_%26_Testing-10B981?style=for-the-badge&logo=checkmarx&logoColor=white" />
+</p>
 
----
-
-## 📌 Featured Projects
-
-| Project | Core Tech Stack | Description |
-| :--- | :--- | :--- |
-| **[Gopher-Lock](https://github.com/dori-simpson/gopher-lock)** | Go, PostgreSQL, Docker | A high-performance, containerized backend system built with SRE principles, robust connection pooling, and automated service reliability. |
-| **[Customer Analytics & Revenue Intelligence](https://github.com/dori-simpson/customer_analysis)** | Python, SQL, Pandas | RFM segmentation, data sanitization pipelines, and uplift testing designed to extract actionable business intelligence from complex transaction data. |
-| **[Predictive Modeling & Anomaly Detection](https://github.com/dori-simpson/Machine-Learning)** | Scikit-Learn, Python | End-to-end machine learning implementations focusing on diagnostic anomalies, feature engineering, and rigorous statistical validation. |
-| **[Natural Language Processing Pipelines](https://github.com/dori-simpson/Natural-Language-Processing)** | NLP, Python, AWS | Production-ready text processing pipelines engineered for unstructured data extraction and semantic sentiment analysis. |
+</div>
 
 ---
 
-## 🚀 Professional Focus & Certifications
+### 👩‍💻 About Me
 
-* **Current Focus:** Architectural scaling, automated system engineering, and deep data pipelining.
-* **Targeting:** `AWS Certified Solutions Architect` & `AWS Certified AI Practitioner`.
+I'm **Dori Simpson**, a technology enthusiast, analytical thinker, and quality-driven problem solver passionate about exploring the intersection of **Artificial Intelligence (AI)**, **Data Analytics**, **Business Intelligence (BI)**, **Quality Assurance (QA)**, **Software Testing**, and **Test Automation**.
 
-## 📫 Let's Connect
+> *"I believe technology is more than writing code or analyzing numbers. It's about asking better questions, uncovering meaningful patterns, solving complex problems, and transforming ideas into intelligent solutions."*
 
-I am always open to collaborating on open-source initiatives, system reliability challenges, and advanced data engineering/ML opportunities. 
-
-* **Location:** San Antonio, TX
-* **GitHub:** [@dori-simpson](https://github.com/dori-simpson)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+My goal is to bridge the gap between technology, data, and business by turning complex information into actionable insights, software testing into confidence, and innovation into measurable impact.
 
 ---
 
-## 📊 Automated Developer Metrics
+### 🔍 What Drives Me
 
-![Dori's GitHub Stats](https://github-readme-stats.vercel.app/api?username=dori-simpson&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dori-simpson&layout=compact&theme=dark&hide_border=true&langs_count=6)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧪 Quality Assurance & Software Testing</h4>
+      Exploring manual testing, functional testing, test planning, test case development, defect tracking, regression testing, and software quality engineering.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 Artificial Intelligence & Automation</h4>
+      Exploring AI applications, Generative AI, intelligent automation, and emerging technologies that improve efficiency and problem-solving.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📊 Data Analytics & Business Intelligence</h4>
+      Transforming raw data into meaningful insights through data exploration, SQL, Python, reporting, visualization, and business intelligence.
+    </td>
+    <td width="50%" valign="top">
+      <h4>💡 Continuous Learning & Innovation</h4>
+      Developing technical skills, experimenting with new tools, building practical projects, and embracing opportunities to grow in the evolving technology landscape.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <em>I enjoy connecting the dots between data, technology, and business needs. Whether I'm investigating a software defect, exploring an AI application, analyzing a dataset, or developing a dashboard, I approach every challenge with curiosity, precision, and a problem-solving mindset.</em>
+</p>
+
+---
